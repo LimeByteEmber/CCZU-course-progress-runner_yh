@@ -1,0 +1,27 @@
+# Keep the repository limited to the reviewed application and verification files.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/outputs/
+/outputs/*
+!/outputs/PreviewRunner.Core.ps1
+!/outputs/preview_runner.ps1
+!/outputs/preview_runner_worker.ps1
+!/outputs/run_preview_runner.bat
+!/work/
+/work/*
+!/work/tests/
+/work/tests/*
+!/work/tests/preview_runner.tests.ps1
+!/work/tests/preview_runner.workflow.tests.ps1
+!/build/
+/build/*
+!/build/build_preview_runner.ps1
+!/dist/
+/dist/*
+!/dist/CourseProgressRunner.exe
+!/dist/CourseProgressRunner.exe.config
+!/verification/
+/verification/*
+!/verification/2026-10-29.json

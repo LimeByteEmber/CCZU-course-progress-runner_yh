@@ -1,0 +1,26 @@
+{
+  "checkedDate": "2026-10-29",
+  "version": "1.0.0.8",
+  "executableSha256": "FC2D3D61E2D8CEF878F4A84AF9D8E484EA97EB2076360BAE346A91FF8D4525D0",
+  "tests": {
+    "corePassed": 33,
+    "workflowPassed": 5,
+    "failed": 0,
+    "workflowUsesMockApi": true
+  },
+  "ui": {
+    "displayScalingPercent": 200,
+    "normalWindowAndControlsVisuallyVerified": true,
+    "bottomStatusBarVisuallyVerified": true,
+    "maximizeAndRestoreVerified": false
+  },
+  "serviceReadOnlyChecks": {
+    "homePage": "passed",
+    "knowledgePage": "passed",
+    "authentication": "passed",
+    "courseDataRead": "passed"
+  },
+  "liveExerciseSubmissionVerified": false,
+  "livePauseAndResumeVerified": false,
+  "completionStatusMeaning": "Run finished; this does not guarantee the requested number of successful nodes."
+}
