@@ -1,5 +1,7 @@
 # Course Progress Runner
 
+**适用课程：信号与系统。**
+
 Windows 课程进度工具，使用 PowerShell 和 Windows Forms，提供预习、课后练习及组合模式，目标进度支持 95%–100%。当前版本为 **1.0.0.8**。
 
 ## 运行
